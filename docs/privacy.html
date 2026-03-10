@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gizlilik Politikası - APP Plaka Analiz</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #0b0f1a;
+        --fg: #e6e9ef;
+        --muted: #a7b0c0;
+        --card: #121a2b;
+        --accent: #00d26a;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        line-height: 1.55;
+        background: var(--bg);
+        color: var(--fg);
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 32px 16px 64px;
+      }
+      header {
+        background: linear-gradient(180deg, rgba(0, 210, 106, 0.18), transparent);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 18px 16px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 22px;
+        letter-spacing: 0.3px;
+      }
+      .meta {
+        margin: 0;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      section {
+        margin-top: 16px;
+        background: rgba(18, 26, 43, 0.75);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 16px;
+      }
+      h2 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+      a {
+        color: var(--accent);
+      }
+      ul {
+        margin: 8px 0 0;
+        padding-left: 18px;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.95em;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Gizlilik Politikası</h1>
+        <p class="meta">
+          Uygulama: <strong>APP Plaka Analiz</strong><br />
+          Geliştirici: <strong>TeknoGrid Yapay Zeka Destekli Akıllı Yazılım Çözümleri</strong><br />
+          Yürürlük tarihi: <strong>2026-03-10</strong>
+        </p>
+      </header>
+
+      <section>
+        <h2>1) Genel</h2>
+        <p>
+          Bu gizlilik politikası, <strong>APP Plaka Analiz</strong> mobil uygulamasının (“Uygulama”) kişisel
+          verileri nasıl işlediğini açıklar. Uygulama temel olarak araç plakasını kamerayla tarayıp
+          <em>cihaz üzerinde</em> metin tanıma (OCR) ve görüntü analizi yaparak bir tahmin sonucu üretir.
+        </p>
+      </section>
+
+      <section>
+        <h2>2) Hangi verileri işleriz?</h2>
+        <ul>
+          <li>
+            <strong>Plaka görseli / fotoğrafı</strong>: Kamerayla çektiğiniz veya galeriden seçtiğiniz görsel,
+            analiz yapılabilmesi için Uygulama tarafından işlenir.
+          </li>
+          <li>
+            <strong>OCR ile okunan metin (plaka metni)</strong>: Görselden okunan plaka metni analiz sonucunu
+            göstermek için kullanılır.
+          </li>
+          <li>
+            <strong>Uygulama içi teknik kayıtlar (hata/olay günlükleri)</strong>: Uygulama, reklam yükleme
+            durumları gibi teknik bilgileri cihazın sistem günlüklerine yazdırabilir.
+          </li>
+          <li>
+            <strong>Reklam verileri (Google Mobile Ads / AdMob)</strong>: Uygulama reklam göstermek için
+            Google Mobile Ads SDK’sını kullanır. Bu SDK, reklam sunumu/ölçümü için cihaz bilgileri ve
+            tanımlayıcılar gibi bazı verileri Google ve iş ortaklarıyla paylaşabilir.
+          </li>
+        </ul>
+        <p class="note">
+          Not: Uygulamada hesap oluşturma, ad/soyad, e‑posta, telefon, kişi listesi gibi alanlar yoktur.
+        </p>
+      </section>
+
+      <section>
+        <h2>3) Verileri nasıl kullanırız?</h2>
+        <ul>
+          <li><strong>Analiz yapmak</strong>: Seçilen/çekilen görsel üzerinden OCR ve görüntü analizi.</li>
+          <li><strong>Sonucu göstermek</strong>: Plaka metni, sonuç (APP/Orijinal) ve güven oranı.</li>
+          <li><strong>Reklam göstermek</strong>: Uygulamanın sürdürülebilirliği için banner/geçiş reklamları.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4) Veriler cihaz dışına çıkar mı?</h2>
+        <p>
+          Uygulamanın plaka analizi <strong>cihaz üzerinde</strong> çalışacak şekilde tasarlanmıştır ve
+          analiz için seçilen görselleri/plaka metnini geliştiricinin kendi sunucularına göndermeyi amaçlamaz.
+        </p>
+        <p>
+          Bununla birlikte, Uygulamadaki <strong>Google Mobile Ads (AdMob)</strong> reklam bileşeni,
+          reklamların sunulması ve ölçümlenmesi için Google’a/iş ortaklarına belirli verileri aktarabilir.
+        </p>
+      </section>
+
+      <section>
+        <h2>5) İzinler</h2>
+        <ul>
+          <li><strong>Kamera izni</strong>: Plaka taramak ve fotoğraf çekmek için gereklidir.</li>
+          <li>
+            <strong>Fotoğraf/medya erişimi</strong>: Galeriden görsel seçme özelliği, kullanıcı seçimiyle
+            çalışır (cihaz/Android sürümüne göre sistem seçici kullanılabilir).
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6) Saklama süresi</h2>
+        <ul>
+          <li>
+            <strong>Analiz geçmişi</strong>: Uygulama oturumu boyunca bellek içinde tutulabilir; uygulama
+            kapandığında kaybolabilir.
+          </li>
+          <li>
+            <strong>Geçici dosyalar</strong>: Analiz sırasında bazı görseller cihazda geçici dosyalar olarak
+            oluşabilir (örn. kırpılmış görüntü). Bu dosyalar cihazın geçici alanlarında/uygulama önbelleğinde
+            bulunabilir ve işletim sistemi tarafından otomatik temizlenebilir. İsterseniz uygulama verilerini
+            temizleyerek de kaldırabilirsiniz.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7) Üçüncü taraf hizmetler</h2>
+        <p>Uygulama aşağıdaki üçüncü taraf hizmeti kullanır:</p>
+        <ul>
+          <li>
+            <strong>Google Mobile Ads (AdMob)</strong> – Reklam sunumu ve ölçümü.
+            <br />
+            Google gizlilik politikası:
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank"
+              >https://policies.google.com/privacy</a
+            >
+            <br />
+            Google reklam teknolojileri:
+            <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank"
+              >https://policies.google.com/technologies/ads</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8) Çocukların gizliliği</h2>
+        <p>
+          Uygulama <strong>13 yaş altı çocuklara yönelik değildir</strong>. 13 yaş altı çocuklardan bilerek
+          kişisel veri toplamayız. Böyle bir durumdan şüpheleniyorsanız bizimle iletişime geçebilirsiniz.
+        </p>
+      </section>
+
+      <section>
+        <h2>9) Güvenlik</h2>
+        <p>
+          Verilerinizi korumak için makul teknik önlemler alınır; ancak internet üzerinden veya cihazınızda
+          saklanan/veri işlenen hiçbir sistem %100 güvenli olduğunu garanti edemez.
+        </p>
+      </section>
+
+      <section>
+        <h2>10) Haklarınız ve seçenekler</h2>
+        <ul>
+          <li>
+            <strong>Kamera iznini kapatma</strong>: Cihaz ayarlarından kamera iznini kaldırabilirsiniz
+            (bu durumda tarama özelliği çalışmaz).
+          </li>
+          <li>
+            <strong>Uygulama verilerini temizleme</strong>: Cihaz ayarlarından uygulama depolamasını/önbelleğini
+            temizleyebilirsiniz.
+          </li>
+          <li>
+            <strong>Reklam tercihleri</strong>: Google’ın reklam ayarları ve cihazınızdaki “Reklam Kimliği”
+            seçenekleri üzerinden kişiselleştirilmiş reklam tercihlerinizi yönetebilirsiniz.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>11) Değişiklikler</h2>
+        <p>
+          Bu politikayı zaman zaman güncelleyebiliriz. Güncellemeler bu sayfada yayınlandığında yürürlüğe girer.
+        </p>
+      </section>
+
+      <section>
+        <h2>12) İletişim</h2>
+        <p>
+          Gizlilikle ilgili sorularınız için bizimle iletişime geçin:
+        </p>
+        <ul>
+          <li><strong>Web</strong>: <a href="https://teknogrid.com.tr/" rel="noopener noreferrer" target="_blank">https://teknogrid.com.tr/</a></li>
+          <li><strong>E-posta</strong>: <code>privacy@teknogrid.com.tr</code> (örnek adres – kendi adresinizle değiştirin)</li>
+        </ul>
+        <p class="note">
+          Not: E‑posta adresiniz farklıysa, lütfen bu sayfadaki adresi güncelleyin ve Play Console’daki URL’yi
+          buna göre kullanın.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
+

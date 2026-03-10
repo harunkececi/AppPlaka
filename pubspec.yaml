@@ -1,0 +1,49 @@
+name: app_plaka
+description: Araç plakasının APP mi orijinal mi olduğunu analiz eden "App Plaka Tespit" Flutter uygulaması.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  google_mobile_ads: ^5.1.0
+
+  # Kamera görüntüsü için
+  camera: ^0.11.0+2
+
+  # Metin tanıma (Google ML Kit)
+  google_mlkit_text_recognition: ^0.12.0
+
+  # Görüntü işleme yardımcıları
+  image: ^4.2.0
+
+  # (İsteğe bağlı) TensorFlow Lite entegrasyonu
+  tflite_flutter: ^0.10.4
+
+  # Galeriden resim seçmek için (Android Photo Picker/SAF; medya izni gerekmez)
+  file_selector: ^1.0.3
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - app_icon.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "app_icon.png"
+

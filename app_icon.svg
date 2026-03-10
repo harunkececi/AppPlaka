@@ -1,0 +1,56 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024"
+     xmlns="http://www.w3.org/2000/svg">
+  <!-- Arka plan -->
+  <rect width="1024" height="1024" fill="#000000"/>
+
+  <!-- TeknoGrid düğüm ağı (beyaz) -->
+  <g fill="#FFFFFF">
+    <!-- Merkez daire -->
+    <circle cx="512" cy="420" r="150"/>
+
+    <!-- Kollar -->
+    <line x1="512" y1="420" x2="220" y2="200" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round"/>
+    <line x1="512" y1="420" x2="820" y2="220" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round"/>
+    <line x1="512" y1="420" x2="860" y2="640" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round"/>
+    <line x1="512" y1="420" x2="190" y2="680" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round"/>
+    <line x1="512" y1="420" x2="512" y2="90" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round"/>
+    <line x1="512" y1="420" x2="512" y2="880" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round"/>
+
+    <!-- Uç daireler -->
+    <circle cx="220" cy="200" r="55"/>
+    <circle cx="820" cy="220" r="70"/>
+    <circle cx="860" cy="640" r="80"/>
+    <circle cx="190" cy="680" r="70"/>
+    <circle cx="512" cy="90" r="65"/>
+    <circle cx="512" cy="880" r="85"/>
+  </g>
+
+  <!-- Plaka kartı (logo ismine uygun) -->
+  <g transform="translate(180, 620)">
+    <!-- Gölge -->
+    <rect x="16" y="26" width="664" height="190" rx="28" fill="#000000" opacity="0.35"/>
+    <!-- Plaka gövdesi -->
+    <rect x="0" y="0" width="664" height="190" rx="28" fill="#F5F5F5"/>
+    <rect x="0" y="0" width="110" height="190" rx="28" fill="#0052A5"/>
+
+    <!-- TR yazısı -->
+    <text x="55" y="112" text-anchor="middle"
+          font-family="Segoe UI, system-ui, sans-serif"
+          font-size="64" font-weight="700"
+          fill="#FFFFFF">TR</text>
+
+    <!-- APP yazısı -->
+    <text x="210" y="118"
+          font-family="Segoe UI, system-ui, sans-serif"
+          font-size="72" font-weight="800"
+          letter-spacing="10"
+          fill="#111111">APP</text>
+
+    <!-- PLAKA TESPİT alt başlık -->
+    <text x="210" y="165"
+          font-family="Segoe UI, system-ui, sans-serif"
+          font-size="32" font-weight="600"
+          letter-spacing="6"
+          fill="#444444">PLAKA TESPİT</text>
+  </g>
+</svg>
