@@ -6,6 +6,12 @@ import 'screens/splash_screen.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await MobileAds.instance.initialize();
+  await MobileAds.instance.updateRequestConfiguration(
+    RequestConfiguration(
+      // Matches the device id printed by the SDK in your logs.
+      testDeviceIds: const ['5D69E504222FBA1F13912E855D8DD26A'],
+    ),
+  );
   runApp(const AppPlakaApp());
 }
 

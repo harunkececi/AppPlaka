@@ -2,7 +2,7 @@ name: app_plaka
 description: Araç plakasının APP mi orijinal mi olduğunu analiz eden "App Plaka Tespit" Flutter uygulaması.
 publish_to: "none"
 
-version: 1.0.0+1
+version: 1.0.1+6
 
 environment:
   sdk: ">=3.0.0 <4.0.0"

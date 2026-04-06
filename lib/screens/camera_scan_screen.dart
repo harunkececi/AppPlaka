@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:file_selector/file_selector.dart';
 
+import '../ads/ad_unit_ids.dart';
 import '../services/plate_analyzer.dart';
 import '../services/history_store.dart';
 import 'analysis_screen.dart';
@@ -24,7 +25,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> {
   bool _hasShownPreScanWarning = false;
 
   String get _interstitialUnitId {
-    return 'ca-app-pub-5604747963074266/6883336330';
+    return AdUnitIds.interstitial();
   }
 
   @override

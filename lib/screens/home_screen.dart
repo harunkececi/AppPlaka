@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../ads/ad_unit_ids.dart';
 import 'camera_scan_screen.dart';
 import 'history_screen.dart';
 
@@ -267,7 +268,7 @@ class _HomeBannerAdState extends State<_HomeBannerAd> {
   String? _lastError;
 
   String get _bannerUnitId {
-    return 'ca-app-pub-5604747963074266/8279703129';
+    return AdUnitIds.banner();
   }
 
   @override

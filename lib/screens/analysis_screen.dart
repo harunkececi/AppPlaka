@@ -75,92 +75,104 @@ class AnalysisScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             Expanded(
-              child: Column(
+              child: ListView(
                 children: [
-                  Expanded(
-                    child: ListView.separated(
-                      itemCount: analysis.details.length,
-                      separatorBuilder: (_, __) => const Divider(height: 1),
-                      itemBuilder: (context, index) {
-                        final detail = analysis.details[index];
-
-                        IconData icon;
-                        Color iconColor;
-
-                        if (detail.startsWith('TR bandı tespit edildi')) {
-                          icon = Icons.flag;
-                          iconColor = Colors.blueAccent;
-                        } else if (detail.startsWith('TR bandı bulunamadı')) {
-                          icon = Icons.flag_outlined;
-                          iconColor = Colors.grey;
-                        } else if (detail.startsWith('Font kalınlığı standart görünüyor')) {
-                          icon = Icons.text_fields;
-                          iconColor = Colors.green;
-                        } else if (detail.startsWith('Font kalınlığı standart dışı görünüyor')) {
-                          icon = Icons.text_fields;
-                          iconColor = Colors.redAccent;
-                        } else if (detail.startsWith('Karakter aralığı normal')) {
-                          icon = Icons.space_bar;
-                          iconColor = Colors.green;
-                        } else if (detail.startsWith('Karakter aralığı uyumsuz')) {
-                          icon = Icons.space_bar;
-                          iconColor = Colors.orange;
-                        } else if (detail.startsWith('Karakter hizalanması düzgün')) {
-                          icon = Icons.straighten;
-                          iconColor = Colors.green;
-                        } else if (detail.startsWith('Karakter hizalanması dengesiz')) {
-                          icon = Icons.straighten;
-                          iconColor = Colors.redAccent;
-                        } else if (detail.startsWith('Orta bölgede hologram benzeri desen tespit edildi')) {
-                          icon = Icons.brightness_5;
-                          iconColor = Colors.blueGrey;
-                        } else if (detail.startsWith('Orta bölgede belirgin hologram deseni görülmedi')) {
-                          icon = Icons.brightness_5_outlined;
-                          iconColor = Colors.grey;
-                        } else if (detail.startsWith('Alt orta bölgede mühür/damga benzeri desen tespit edildi')) {
-                          icon = Icons.verified;
-                          iconColor = Colors.teal;
-                        } else if (detail.startsWith('Alt orta bölgede belirgin mühür/damga deseni görülmedi')) {
-                          icon = Icons.verified_outlined;
-                          iconColor = Colors.grey;
-                        } else {
-                          icon = Icons.info_outline;
-                          iconColor = Theme.of(context).colorScheme.primary;
-                        }
-
-                        return ListTile(
-                          dense: true,
-                          leading: Icon(icon, color: iconColor),
-                          title: Text(detail),
-                        );
-                      },
+                  for (int index = 0; index < analysis.details.length; index++) ...[
+                    _DetailTile(detail: analysis.details[index]),
+                    if (index != analysis.details.length - 1)
+                      const Divider(height: 1),
+                  ],
+                  const SizedBox(height: 12),
+                  const Padding(
+                    padding: EdgeInsets.symmetric(horizontal: 8),
+                    child: Text(
+                      'Bu uygulama yalnızca bilgilendirme amaçlıdır; sonuçlar resmi kurum kararlarının yerine geçmez.',
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: Colors.grey,
+                      ),
+                      textAlign: TextAlign.center,
                     ),
                   ),
-                  const SizedBox(height: 8),
-                  const Text(
-                    'Bu uygulama yalnızca bilgilendirme amaçlıdır; sonuçlar resmi kurum kararlarının yerine geçmez.',
-                    style: TextStyle(
-                      fontSize: 12,
-                      color: Colors.grey,
+                  const SizedBox(height: 6),
+                  const Padding(
+                    padding: EdgeInsets.symmetric(horizontal: 8),
+                    child: Text(
+                      'Not: Eski (2024 öncesi) orijinal plakalarda karekod bulunmaz. '
+                      'Karekod zorunluluğu 1 Ocak 2024 sonrası tescil edilen yeni plakalar için geçerlidir.',
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: Colors.grey,
+                      ),
+                      textAlign: TextAlign.center,
                     ),
-                    textAlign: TextAlign.center,
                   ),
                   const SizedBox(height: 4),
-                  const Text(
-                    'Not: Eski (2024 öncesi) orijinal plakalarda karekod bulunmaz. '
-                    'Karekod zorunluluğu 1 Ocak 2024 sonrası tescil edilen yeni plakalar için geçerlidir.',
-                    style: TextStyle(
-                      fontSize: 12,
-                      color: Colors.grey,
-                    ),
-                    textAlign: TextAlign.center,
-                  ),
                 ],
               ),
             ),
           ],
         ),
       ),
+    );
+  }
+}
+
+class _DetailTile extends StatelessWidget {
+  const _DetailTile({required this.detail});
+
+  final String detail;
+
+  @override
+  Widget build(BuildContext context) {
+    IconData icon;
+    Color iconColor;
+
+    if (detail.startsWith('TR bandı tespit edildi')) {
+      icon = Icons.flag;
+      iconColor = Colors.blueAccent;
+    } else if (detail.startsWith('TR bandı bulunamadı')) {
+      icon = Icons.flag_outlined;
+      iconColor = Colors.grey;
+    } else if (detail.startsWith('Font kalınlığı standart görünüyor')) {
+      icon = Icons.text_fields;
+      iconColor = Colors.green;
+    } else if (detail.startsWith('Font kalınlığı standart dışı görünüyor')) {
+      icon = Icons.text_fields;
+      iconColor = Colors.redAccent;
+    } else if (detail.startsWith('Karakter aralığı normal')) {
+      icon = Icons.space_bar;
+      iconColor = Colors.green;
+    } else if (detail.startsWith('Karakter aralığı uyumsuz')) {
+      icon = Icons.space_bar;
+      iconColor = Colors.orange;
+    } else if (detail.startsWith('Karakter hizalanması düzgün')) {
+      icon = Icons.straighten;
+      iconColor = Colors.green;
+    } else if (detail.startsWith('Karakter hizalanması dengesiz')) {
+      icon = Icons.straighten;
+      iconColor = Colors.redAccent;
+    } else if (detail.startsWith('Orta bölgede hologram benzeri desen tespit edildi')) {
+      icon = Icons.brightness_5;
+      iconColor = Colors.blueGrey;
+    } else if (detail.startsWith('Orta bölgede belirgin hologram deseni görülmedi')) {
+      icon = Icons.brightness_5_outlined;
+      iconColor = Colors.grey;
+    } else if (detail.startsWith('Alt orta bölgede mühür/damga benzeri desen tespit edildi')) {
+      icon = Icons.verified;
+      iconColor = Colors.teal;
+    } else if (detail.startsWith('Alt orta bölgede belirgin mühür/damga deseni görülmedi')) {
+      icon = Icons.verified_outlined;
+      iconColor = Colors.grey;
+    } else {
+      icon = Icons.info_outline;
+      iconColor = Theme.of(context).colorScheme.primary;
+    }
+
+    return ListTile(
+      dense: true,
+      leading: Icon(icon, color: iconColor),
+      title: Text(detail),
     );
   }
 }
